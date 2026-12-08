@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | **Alvina Inayath Sha**| **Reg. No.:** | **26013515** |
+| **Name:** | **Alvina Sha**| **Reg. No.:** | **26013515** |
 |---|---|---|---|
 | **Date:** | **03-12-2026** | **Batch / Section:** | **26ODJ084** |
 
@@ -57,49 +57,59 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+  <img width="307" height="551" alt="image" src="https://github.com/user-attachments/assets/e331cbb9-c556-4610-a711-0f794ca6467a" />
+
+
+<img width="955" height="726" alt="image" src="https://github.com/user-attachments/assets/6f08cb49-ea3b-422d-b882-eb4360eb0271" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+
+  <img width="307" height="551" alt="image" src="https://github.com/user-attachments/assets/2f72e784-8146-457d-a591-4edb832cc6fc" />
+
+<img width="953" height="730" alt="image" src="https://github.com/user-attachments/assets/ea59ee8c-31be-4079-9078-a14e8c4fd059" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage, Vin = 10V**      
+**Frequency, f = 1000 Hz**      
+**Null voltage = 0 V**
 
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | 1 | 0.15  |
+| 2 | 2 | 0.31 |
+| 3 | 3 | 0.46 |
+| 4 | 4 | 0.62 |
+| 5 | 5 | 0.77 |
+| 6 | 6 | 0.93 |
+| 7 | 7 | 1.08 |
+| 8 | 8 | 1.24 |
+| 9 | 9 | 1.39 |
+| 10 | 10 | 1.55 |
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | 1 | -0.15  |
+| 2 | 2 | -0.31 |
+| 3 | 3 | -0.46 |
+| 4 | 4 | -0.62 |
+| 5 | 5 | -0.77 |
+| 6 | 6 | -0.93 |
+| 7 | 7 | -1.08 |
+| 8 | 8 | -1.24 |
+| 9 | 9 | -1.39 |
+| 10 | 10 | -1.55 |
 
 ## FORMULA
 
